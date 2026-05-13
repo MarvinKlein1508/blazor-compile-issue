@@ -1,0 +1,24 @@
+﻿@page "/"
+
+<PageTitle>Home</PageTitle>
+
+
+
+<MyComponent @oncontextmenu="LogMe" />
+
+<br />
+@* Does not compile *@
+@* <MyComponent @oncontextmenu="LogMe" @oncontextmenu:preventDefault="true" /> *@
+
+<br />
+
+<div style="background-color: yellow; padding: 1em;" @oncontextmenu="LogMe" @oncontextmenu:preventDefault="true">
+    Hello World
+</div>
+
+@code {
+    private void LogMe()
+    {
+        Console.WriteLine("Hello World");
+    }
+}

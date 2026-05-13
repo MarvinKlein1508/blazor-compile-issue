@@ -1,0 +1,8 @@
+﻿<div style="background-color: red; padding: 1em;" @attributes="AdditionalAttributes">
+    Hello world
+</div>
+
+@code {
+    [Parameter(CaptureUnmatchedValues = true)]
+    public Dictionary<string, object>? AdditionalAttributes { get; set; }
+}
